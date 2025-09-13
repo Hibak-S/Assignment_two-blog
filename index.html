@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Thoughtful Blogger</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" data-page="home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="about">About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page Content -->
+    <div id="home" class="page-content active">
+        <!-- Hero Section -->
+        <div class="hero-section text-center">
+            <div class="container">
+                <h1 class="display-4">Welcome to My Personal Blog</h1>
+                <p class="lead">Sharing thoughts, ideas, and experiences from my journey</p>
+                <a href="#" class="btn btn-primary btn-lg mt-3" data-page="blog">Read Blog</a>
+            </div>
+        </div>
+
+        <!-- Featured Posts -->
+        <div class="container">
+            <h2 class="text-center mb-5">Featured Posts</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <img src="politics.jfif" class="card-img-top" alt="Post 1">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Politics</span>
+                            <h5 class="card-title">2026 Presidential Race Heats Up</h5>
+                            <p class="card-text">Analysis of the current political landscape and key candidates emerging for the 2026 election.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1575320181282-9afab399332c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Post 2">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Environment</span>
+                            <h5 class="card-title">Climate Policy Stalls at International Summit</h5>
+                            <p class="card-text">Despite urgent warnings from scientists, political divisions have hampered progress on climate action.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Post 3">
+                        <div class="card-body">
+                            <span class="badge bg-warning mb-2">Economy</span>
+                            <h5 class="card-title">Economic Legislation Faces Congressional Hurdles</h5>
+                            <p class="card-text">The proposed economic stimulus package has hit significant obstacles in Congress, with lawmakers divided along party lines.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card">
+                        <img src="tech.jfif" class="card-img-top" alt="Post 4">
+                        <div class="card-body">
+                            <span class="badge bg-info mb-2">Technology</span>
+                            <h5 class="card-title">Tech Regulations Debate Intensifies in Congress</h5>
+                            <p class="card-text">Lawmakers are grappling with how to regulate big tech companies without stifling innovation.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="bg-light mt-5 py-5">
+            <div class="container text-center">
+                <h2>Subscribe to My Newsletter</h2>
+                <p class="lead">Get the latest posts delivered straight to your inbox</p>
+                <form class="row justify-content-center mt-4">
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email address">
+                            <button class="btn btn-primary" type="submit">Subscribe</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Page Content -->
+    <div id="blog" class="page-content">
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="mb-4">Latest Blog Posts</h2>
+                    
+                    <!-- Blog Post 1 -->
+                    <div class="card mb-4">
+                        <img src="politics.jfif" class="card-img-top" alt="Post 1">
+                        <div class="card-body">
+                            <div class="post-meta">
+                                <span class="me-3"><i class="far fa-calendar me-1"></i> July 15, 2025</span>
+                                <span><i class="far fa-comment me-1"></i> 24 Comments</span>
+                            </div>
+                            <span class="badge badge-category mb-2">Politics</span>
+                            <h3 class="card-title">2026 Presidential Race Heats Up: Key Candidates Emerge</h3>
+                            <p class="card-text">The 2026 presidential election is already showing signs of being one of the most contentious in recent history. With several key candidates announcing their campaigns, the political landscape is shifting rapidly. This article analyzes the top contenders and their potential impact on the race.</p>
+                            <p class="card-text">Recent polling data suggests a close race between established political figures and newcomers who are challenging the status quo. The role of social media in shaping public opinion has never been more significant, with candidates leveraging digital platforms to reach voters directly.</p>
+                            <a href="#" class="read-more">Continue Reading →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Blog Post 2 -->
+                    <div class="card mb-4">
+                        <img src="https://images.unsplash.com/photo-1575320181282-9afab399332c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Post 2">
+                        <div class="card-body">
+                            <div class="post-meta">
+                                <span class="me-3"><i class="far fa-calendar me-1"></i> September 10, 2025</span>
+                                <span><i class="far fa-comment me-1"></i> 18 Comments</span>
+                            </div>
+                            <span class="badge bg-success mb-2">Environment</span>
+                            <h3 class="card-title">Climate Policy Stalls at International Summit: What's Next?</h3>
+                            <p class="card-text">The recent Global Climate Summit ended with mixed results as world leaders struggled to agree on ambitious emissions targets. Despite urgent warnings from scientists, political divisions have hampered progress on key issues including carbon pricing and fossil fuel subsidies.</p>
+                            <p class="card-text">Developing nations expressed frustration with the lack of commitment from wealthier countries to provide climate finance. The final agreement included some progress on adaptation measures but fell short of the transformative action needed to limit global warming to 1.5°C.</p>
+                            <a href="#" class="read-more">Continue Reading →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Blog Post 3 -->
+                    <div class="card mb-4">
+                        <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Post 3">
+                        <div class="card-body">
+                            <div class="post-meta">
+                                <span class="me-3"><i class="far fa-calendar me-1"></i> September 5, 2025</span>
+                                <span><i class="far fa-comment me-1"></i> 32 Comments</span>
+                            </div>
+                            <span class="badge bg-warning mb-2">Economy</span>
+                            <h3 class="card-title">Economic Legislation Faces Congressional Hurdles</h3>
+                            <p class="card-text">The proposed economic stimulus package has hit significant obstacles in Congress, with lawmakers divided along party lines. The bill aims to address rising inflation while providing support for vulnerable households and investments in infrastructure.</p>
+                            <p class="card-text">Key points of contention include the overall size of the package, funding mechanisms, and specific policy provisions. Negotiations are ongoing, but the timeline for passage remains uncertain as both parties seek to leverage the legislation for political advantage in the upcoming midterm elections.</p>
+                            <a href="#" class="read-more">Continue Reading →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Blog Post 4 -->
+                    <div class="card mb-4">
+                        <img src="tech.jfif" class="card-img-top" alt="Post 4">
+                        <div class="card-body">
+                            <div class="post-meta">
+                                <span class="me-3"><i class="far fa-calendar me-1"></i> September 28, 2025</span>
+                                <span><i class="far fa-comment me-1"></i> 29 Comments</span>
+                            </div>
+                            <span class="badge bg-info mb-2">Technology</span>
+                            <h3 class="card-title">Tech Regulations Debate Intensifies in Congress</h3>
+                            <p class="card-text">Lawmakers are grappling with how to regulate big tech companies without stifling innovation. Recent hearings have highlighted concerns about data privacy, market competition, and the spread of misinformation on digital platforms.</p>
+                            <p class="card-text">Several bipartisan bills have been introduced, but reaching consensus on specific provisions has proven challenging. The tech industry has launched an extensive lobbying campaign, arguing that excessive regulation could harm American competitiveness in the global market.</p>
+                            <a href="#" class="read-more">Continue Reading →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">Previous</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">Next</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <!-- About Widget -->
+                    <div class="sidebar-widget">
+                        <h4 class="widget-title">About Me</h4>
+                        <img src="Daria.pfp.jfif" class="rounded-circle mb-3" alt="Author" width="100">
+                        <p>Hello! I'm a political analyst and blogger passionate about exploring the intersection of politics, policy, and society. Join me as we navigate the complex world of modern governance.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm" data-page="about">Read More</a>
+                    </div>
+                    
+                    <!-- Categories Widget -->
+                    <div class="sidebar-widget">
+                        <h4 class="widget-title">Categories</h4>
+                        <ul class="category-list">
+                            <li><a href="#">Politics <span class="badge bg-primary float-end">12</span></a></li>
+                            <li><a href="#">Economy <span class="badge bg-primary float-end">8</span></a></li>
+                            <li><a href="#">Environment <span class="badge bg-primary float-end">6</span></a></li>
+                            <li><a href="#">Technology <span class="badge bg-primary float-end">9</span></a></li>
+                            <li><a href="#">Healthcare <span class="badge bg-primary float-end">7</span></a></li>
+                            <li><a href="#">Education <span class="badge bg-primary float-end">5</span></a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Recent Comments Widget -->
+                    <div class="sidebar-widget">
+                        <h4 class="widget-title">Recent Comments</h4>
+                        <div class="comment">
+                            <div class="comment-avatar">JD</div>
+                            <div class="comment-content">
+                                <div class="comment-author">Jama Dirie</div>
+                                <p class="comment-text">Great analysis of the current political landscape. I agree with your assessment of...</p>
+                                <div class="comment-date">July 16, 2025</div>
+                            </div>
+                        </div>
+                        <div class="comment">
+                            <div class="comment-avatar">SA</div>
+                            <div class="comment-content">
+                                <div class="comment-author">Sarah Ahmed</div>
+                                <p class="comment-text">While I understand your perspective, I think you're missing an important factor...</p>
+                                <div class="comment-date">July 14, 2025</div>
+                            </div>
+                        </div>
+                        <div class="comment">
+                            <div class="comment-avatar">MB</div>
+                            <div class="comment-content">
+                                <div class="comment-author">Marie Bushiri</div>
+                                <p class="comment-text">Thanks for shedding light on this issue. The data you presented was eye-opening...</p>
+                                <div class="comment-date">July 12, 2025</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Subscribe Widget -->
+                    <div class="sidebar-widget">
+                        <h4 class="widget-title">Subscribe</h4>
+                        <p>Stay updated with the latest posts. Subscribe to my newsletter.</p>
+                        <form>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" placeholder="Your email address">
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Page Content -->
+    <div id="gallery" class="page-content">
+        <div class="container mt-5">
+            <h2 class="text-center mb-5">My Gallery</h2>
+            <div class="row">
+                <div class="col-md-4 gallery-item">
+                    <img src="Atlas book.jfif" alt="Gallery 1" class="img-fluid">
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <img src="International Delegates Meeting.jfif" alt="Gallery 2" class="img-fluid">
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <img src="image7.jfif" alt="Gallery 3" class="img-fluid">
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <img src="UN.jfif" alt="Gallery 4" class="img-fluid">
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <img src="image5.jfif" alt="Gallery 5" class="img-fluid">
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <img src="can’t wait to travel the world 🌍 ✈️.jfif" alt="Gallery 6" class="img-fluid">
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <img src="image3.jfif" alt="Gallery 7" class="img-fluid">
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <img src="image2.jfif" alt="Gallery 8" class="img-fluid">
+                </div>
+                <div class="col-md-4 gallery-item">
+                    <img src="image1.jfif" alt="Gallery 9" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Page Content -->
+    <div id="about" class="page-content">
+        <div class="container mt-5">
+            <div class="about-section">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="Daria.pfp.jfif" alt="About Me" class="profile-img">
+                    </div>
+                    <div class="col-md-7">
+                        <h2>About Me</h2>
+                        <p>Hello! I'm Hibaq Sahal, a political analyst and writer with over 10 years of experience covering domestic and international politics. I hold a Master's degree in Political Science from Georgetown University and have worked as a policy advisor before transitioning to journalism and analysis.</p>
+                        <p>My work has been featured in several major publications, and I'm passionate about making complex political issues accessible to everyone. I believe that informed citizens are essential for a healthy democracy.</p>
+                        <p>When I'm not writing or analyzing current events, you can find me hiking, reading historical nonfiction, or experimenting with new recipes in the kitchen.</p>
+                        
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-medium-m"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <i class="fas fa-pencil-alt fa-3x mb-3 text-primary"></i>
+                            <h3>Writer & Analyst</h3>
+                            <p>Specializing in political commentary and policy analysis with a focus on making complex issues understandable.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <i class="fas fa-graduation-cap fa-3x mb-3 text-primary"></i>
+                            <h3>Educator</h3>
+                            <p>Conducting workshops and seminars on media literacy and political engagement for community organizations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Page Content -->
+    <div id="contact" class="page-content">
+        <div class="container mt-5">
+            <h2 class="text-center mb-5">Contact Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="contact-form">
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Your Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Your Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                    <h4>Address</h4>
+                    <p>1234 Political Avenue, Washington, DC 20001</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                    <h4>Email</h4>
+                    <p>contact@thoughtfulblogger.com</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                    <h4>Phone</h4>
+                    <p>(202) 555-7890</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>Thoughtful Blogger</h4>
+                    <p>Exploring the world of politics, policy, and society through thoughtful analysis and commentary.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#" data-page="blog">Blog</a></li>
+                        <li><a href="#" data-page="gallery">Gallery</a></li>
+                        <li><a href="#" data-page="about">About Me</a></li>
+                        <li><a href="#" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>Subscribe</h4>
+                    <p>Stay updated with my latest posts</p>
+                    <form>
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button class="btn btn-primary" type="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright text-center">
+                <p>&copy; 2025 Thoughtful Blogger. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Handle page navigation
+            const navLinks = document.querySelectorAll('.nav-link, .read-more, .footer-links a');
+            const pageContents = document.querySelectorAll('.page-content');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetPage = this.getAttribute('data-page');
+                    
+                    // Hide all pages
+                    pageContents.forEach(page => {
+                        page.classList.remove('active');
+                    });
+                    
+                    // Show target page
+                    document.getElementById(targetPage).classList.add('active');
+                    
+                    // Update active nav link
+                    document.querySelectorAll('.nav-link').forEach(navLink => {
+                        navLink.classList.remove('active');
+                    });
+                    
+                    document.querySelector(`.nav-link[data-page="${targetPage}"]`).classList.add('active');
+                    
+                    // Scroll to top
+                    window.scrollTo(0, 0);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
